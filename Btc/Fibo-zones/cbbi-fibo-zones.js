@@ -2471,7 +2471,7 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2026-11-19",
-    "endDate": "2026-12-02",
+    "endDate": "2026-12-03",
     "zone": {
       "min": 23.6,
       "max": 38.2
