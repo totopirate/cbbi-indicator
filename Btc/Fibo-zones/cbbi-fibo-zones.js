@@ -207,22 +207,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2012-02-14",
-    "endDate": "2012-07-09",
+    "endDate": "2012-07-08",
     "zone": {
       "min": 14.6,
       "max": 23.6
     }
   },
   {
-    "startDate": "2012-07-10",
-    "endDate": "2012-08-13",
+    "startDate": "2012-07-09",
+    "endDate": "2012-08-12",
     "zone": {
       "min": 23.6,
       "max": 38.2
     }
   },
   {
-    "startDate": "2012-08-14",
+    "startDate": "2012-08-13",
     "endDate": "2012-08-18",
     "zone": {
       "min": 38.2,
@@ -239,22 +239,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2012-09-18",
-    "endDate": "2012-10-06",
+    "endDate": "2012-10-07",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2012-10-07",
-    "endDate": "2013-01-27",
+    "startDate": "2012-10-08",
+    "endDate": "2013-01-26",
     "zone": {
       "min": 23.6,
       "max": 38.2
     }
   },
   {
-    "startDate": "2013-01-28",
+    "startDate": "2013-01-27",
     "endDate": "2013-02-21",
     "zone": {
       "min": 38.2,
@@ -271,14 +271,14 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2013-02-23",
-    "endDate": "2013-02-25",
+    "endDate": "2013-02-24",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2013-02-26",
+    "startDate": "2013-02-25",
     "endDate": "2013-03-18",
     "zone": {
       "min": 50,
@@ -335,14 +335,14 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2013-07-04",
-    "endDate": "2013-07-13",
+    "endDate": "2013-07-12",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2013-07-14",
+    "startDate": "2013-07-13",
     "endDate": "2013-07-23",
     "zone": {
       "min": 50,
@@ -367,6 +367,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2013-10-24",
+    "endDate": "2013-10-25",
+    "zone": {
+      "min": 61.8,
+      "max": 78.6
+    }
+  },
+  {
+    "startDate": "2013-10-26",
+    "endDate": "2013-10-26",
+    "zone": {
+      "min": 50,
+      "max": 61.8
+    }
+  },
+  {
+    "startDate": "2013-10-27",
     "endDate": "2013-11-16",
     "zone": {
       "min": 61.8,
@@ -391,14 +407,30 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2013-11-23",
-    "endDate": "2013-12-07",
+    "endDate": "2013-12-08",
     "zone": {
       "min": 90,
       "max": 100
     }
   },
   {
-    "startDate": "2013-12-08",
+    "startDate": "2013-12-09",
+    "endDate": "2013-12-09",
+    "zone": {
+      "min": 85.4,
+      "max": 90
+    }
+  },
+  {
+    "startDate": "2013-12-10",
+    "endDate": "2013-12-10",
+    "zone": {
+      "min": 90,
+      "max": 100
+    }
+  },
+  {
+    "startDate": "2013-12-11",
     "endDate": "2013-12-15",
     "zone": {
       "min": 85.4,
@@ -415,22 +447,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2013-12-20",
-    "endDate": "2013-12-25",
+    "endDate": "2013-12-24",
     "zone": {
       "min": 61.8,
       "max": 78.6
     }
   },
   {
-    "startDate": "2013-12-26",
-    "endDate": "2014-01-19",
+    "startDate": "2013-12-25",
+    "endDate": "2014-01-21",
     "zone": {
       "min": 78.6,
       "max": 85.4
     }
   },
   {
-    "startDate": "2014-01-20",
+    "startDate": "2014-01-22",
     "endDate": "2014-02-23",
     "zone": {
       "min": 61.8,
@@ -439,38 +471,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2014-02-24",
-    "endDate": "2014-03-03",
+    "endDate": "2014-03-02",
     "zone": {
       "min": 50,
       "max": 61.8
     }
   },
   {
-    "startDate": "2014-03-04",
-    "endDate": "2014-03-13",
+    "startDate": "2014-03-03",
+    "endDate": "2014-03-16",
     "zone": {
       "min": 61.8,
       "max": 78.6
     }
   },
   {
-    "startDate": "2014-03-14",
-    "endDate": "2014-03-14",
-    "zone": {
-      "min": 50,
-      "max": 61.8
-    }
-  },
-  {
-    "startDate": "2014-03-15",
-    "endDate": "2014-03-15",
-    "zone": {
-      "min": 61.8,
-      "max": 78.6
-    }
-  },
-  {
-    "startDate": "2014-03-16",
+    "startDate": "2014-03-17",
     "endDate": "2014-04-01",
     "zone": {
       "min": 50,
@@ -479,6 +495,38 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2014-04-02",
+    "endDate": "2014-04-02",
+    "zone": {
+      "min": 38.2,
+      "max": 50
+    }
+  },
+  {
+    "startDate": "2014-04-03",
+    "endDate": "2014-04-03",
+    "zone": {
+      "min": 50,
+      "max": 61.8
+    }
+  },
+  {
+    "startDate": "2014-04-04",
+    "endDate": "2014-04-20",
+    "zone": {
+      "min": 38.2,
+      "max": 50
+    }
+  },
+  {
+    "startDate": "2014-04-21",
+    "endDate": "2014-04-21",
+    "zone": {
+      "min": 50,
+      "max": 61.8
+    }
+  },
+  {
+    "startDate": "2014-04-22",
     "endDate": "2014-06-01",
     "zone": {
       "min": 38.2,
@@ -487,22 +535,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2014-06-02",
-    "endDate": "2014-06-10",
+    "endDate": "2014-06-11",
     "zone": {
       "min": 50,
       "max": 61.8
     }
   },
   {
-    "startDate": "2014-06-11",
-    "endDate": "2014-08-14",
+    "startDate": "2014-06-12",
+    "endDate": "2014-08-15",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2014-08-15",
+    "startDate": "2014-08-16",
     "endDate": "2014-10-02",
     "zone": {
       "min": 23.6,
@@ -519,14 +567,14 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2014-10-15",
-    "endDate": "2014-10-15",
+    "endDate": "2014-10-20",
     "zone": {
       "min": 23.6,
       "max": 38.2
     }
   },
   {
-    "startDate": "2014-10-16",
+    "startDate": "2014-10-21",
     "endDate": "2014-12-17",
     "zone": {
       "min": 14.6,
@@ -535,14 +583,30 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2014-12-18",
-    "endDate": "2015-10-22",
+    "endDate": "2015-10-18",
     "zone": {
       "min": 0,
       "max": 14.6
     }
   },
   {
-    "startDate": "2015-10-23",
+    "startDate": "2015-10-19",
+    "endDate": "2015-10-19",
+    "zone": {
+      "min": 14.6,
+      "max": 23.6
+    }
+  },
+  {
+    "startDate": "2015-10-20",
+    "endDate": "2015-10-21",
+    "zone": {
+      "min": 0,
+      "max": 14.6
+    }
+  },
+  {
+    "startDate": "2015-10-22",
     "endDate": "2015-11-03",
     "zone": {
       "min": 14.6,
@@ -551,22 +615,6 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2015-11-04",
-    "endDate": "2015-11-07",
-    "zone": {
-      "min": 23.6,
-      "max": 38.2
-    }
-  },
-  {
-    "startDate": "2015-11-08",
-    "endDate": "2015-11-08",
-    "zone": {
-      "min": 14.6,
-      "max": 23.6
-    }
-  },
-  {
-    "startDate": "2015-11-09",
     "endDate": "2015-11-09",
     "zone": {
       "min": 23.6,
@@ -575,6 +623,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2015-11-10",
+    "endDate": "2015-12-01",
+    "zone": {
+      "min": 14.6,
+      "max": 23.6
+    }
+  },
+  {
+    "startDate": "2015-12-02",
+    "endDate": "2015-12-02",
+    "zone": {
+      "min": 23.6,
+      "max": 38.2
+    }
+  },
+  {
+    "startDate": "2015-12-03",
     "endDate": "2015-12-04",
     "zone": {
       "min": 14.6,
@@ -583,14 +647,14 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2015-12-05",
-    "endDate": "2016-06-11",
+    "endDate": "2016-06-10",
     "zone": {
       "min": 23.6,
       "max": 38.2
     }
   },
   {
-    "startDate": "2016-06-12",
+    "startDate": "2016-06-11",
     "endDate": "2016-07-11",
     "zone": {
       "min": 38.2,
@@ -599,14 +663,46 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2016-07-12",
-    "endDate": "2016-11-24",
+    "endDate": "2016-07-16",
     "zone": {
       "min": 23.6,
       "max": 38.2
     }
   },
   {
-    "startDate": "2016-11-25",
+    "startDate": "2016-07-17",
+    "endDate": "2016-07-19",
+    "zone": {
+      "min": 38.2,
+      "max": 50
+    }
+  },
+  {
+    "startDate": "2016-07-20",
+    "endDate": "2016-11-18",
+    "zone": {
+      "min": 23.6,
+      "max": 38.2
+    }
+  },
+  {
+    "startDate": "2016-11-19",
+    "endDate": "2016-11-19",
+    "zone": {
+      "min": 38.2,
+      "max": 50
+    }
+  },
+  {
+    "startDate": "2016-11-20",
+    "endDate": "2016-11-23",
+    "zone": {
+      "min": 23.6,
+      "max": 38.2
+    }
+  },
+  {
+    "startDate": "2016-11-24",
     "endDate": "2016-11-26",
     "zone": {
       "min": 38.2,
@@ -615,14 +711,30 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2016-11-27",
-    "endDate": "2016-12-02",
+    "endDate": "2016-11-27",
     "zone": {
       "min": 23.6,
       "max": 38.2
     }
   },
   {
-    "startDate": "2016-12-03",
+    "startDate": "2016-11-28",
+    "endDate": "2016-11-28",
+    "zone": {
+      "min": 38.2,
+      "max": 50
+    }
+  },
+  {
+    "startDate": "2016-11-29",
+    "endDate": "2016-12-01",
+    "zone": {
+      "min": 23.6,
+      "max": 38.2
+    }
+  },
+  {
+    "startDate": "2016-12-02",
     "endDate": "2017-02-25",
     "zone": {
       "min": 38.2,
@@ -631,22 +743,6 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2017-02-26",
-    "endDate": "2017-02-27",
-    "zone": {
-      "min": 50,
-      "max": 61.8
-    }
-  },
-  {
-    "startDate": "2017-02-28",
-    "endDate": "2017-02-28",
-    "zone": {
-      "min": 38.2,
-      "max": 50
-    }
-  },
-  {
-    "startDate": "2017-03-01",
     "endDate": "2017-03-09",
     "zone": {
       "min": 50,
@@ -655,22 +751,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2017-03-10",
-    "endDate": "2017-03-11",
+    "endDate": "2017-03-10",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2017-03-12",
-    "endDate": "2017-03-16",
+    "startDate": "2017-03-11",
+    "endDate": "2017-03-15",
     "zone": {
       "min": 50,
       "max": 61.8
     }
   },
   {
-    "startDate": "2017-03-17",
+    "startDate": "2017-03-16",
     "endDate": "2017-04-26",
     "zone": {
       "min": 38.2,
@@ -703,6 +799,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2017-07-20",
+    "endDate": "2017-08-16",
+    "zone": {
+      "min": 61.8,
+      "max": 78.6
+    }
+  },
+  {
+    "startDate": "2017-08-17",
+    "endDate": "2017-08-17",
+    "zone": {
+      "min": 78.6,
+      "max": 85.4
+    }
+  },
+  {
+    "startDate": "2017-08-18",
     "endDate": "2017-08-18",
     "zone": {
       "min": 61.8,
@@ -743,6 +855,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2017-10-14",
+    "endDate": "2017-11-04",
+    "zone": {
+      "min": 78.6,
+      "max": 85.4
+    }
+  },
+  {
+    "startDate": "2017-11-05",
+    "endDate": "2017-11-05",
+    "zone": {
+      "min": 85.4,
+      "max": 90
+    }
+  },
+  {
+    "startDate": "2017-11-06",
     "endDate": "2017-11-06",
     "zone": {
       "min": 78.6,
@@ -799,6 +927,38 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2018-02-01",
+    "endDate": "2018-02-18",
+    "zone": {
+      "min": 61.8,
+      "max": 78.6
+    }
+  },
+  {
+    "startDate": "2018-02-19",
+    "endDate": "2018-02-21",
+    "zone": {
+      "min": 78.6,
+      "max": 85.4
+    }
+  },
+  {
+    "startDate": "2018-02-22",
+    "endDate": "2018-02-28",
+    "zone": {
+      "min": 61.8,
+      "max": 78.6
+    }
+  },
+  {
+    "startDate": "2018-03-01",
+    "endDate": "2018-03-01",
+    "zone": {
+      "min": 78.6,
+      "max": 85.4
+    }
+  },
+  {
+    "startDate": "2018-03-02",
     "endDate": "2018-03-02",
     "zone": {
       "min": 61.8,
@@ -823,14 +983,14 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2018-03-31",
-    "endDate": "2018-04-18",
+    "endDate": "2018-04-17",
     "zone": {
       "min": 50,
       "max": 61.8
     }
   },
   {
-    "startDate": "2018-04-19",
+    "startDate": "2018-04-18",
     "endDate": "2018-05-11",
     "zone": {
       "min": 61.8,
@@ -847,14 +1007,14 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2018-06-10",
-    "endDate": "2018-07-26",
+    "endDate": "2018-07-25",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2018-07-27",
+    "startDate": "2018-07-26",
     "endDate": "2018-07-27",
     "zone": {
       "min": 50,
@@ -863,30 +1023,78 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2018-07-28",
-    "endDate": "2018-08-12",
+    "endDate": "2018-07-28",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2018-08-13",
-    "endDate": "2018-08-26",
+    "startDate": "2018-07-29",
+    "endDate": "2018-07-30",
+    "zone": {
+      "min": 50,
+      "max": 61.8
+    }
+  },
+  {
+    "startDate": "2018-07-31",
+    "endDate": "2018-08-13",
+    "zone": {
+      "min": 38.2,
+      "max": 50
+    }
+  },
+  {
+    "startDate": "2018-08-14",
+    "endDate": "2018-08-16",
     "zone": {
       "min": 23.6,
       "max": 38.2
     }
   },
   {
-    "startDate": "2018-08-27",
-    "endDate": "2018-09-06",
+    "startDate": "2018-08-17",
+    "endDate": "2018-08-17",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2018-09-07",
+    "startDate": "2018-08-18",
+    "endDate": "2018-08-18",
+    "zone": {
+      "min": 23.6,
+      "max": 38.2
+    }
+  },
+  {
+    "startDate": "2018-08-19",
+    "endDate": "2018-08-19",
+    "zone": {
+      "min": 38.2,
+      "max": 50
+    }
+  },
+  {
+    "startDate": "2018-08-20",
+    "endDate": "2018-08-22",
+    "zone": {
+      "min": 23.6,
+      "max": 38.2
+    }
+  },
+  {
+    "startDate": "2018-08-23",
+    "endDate": "2018-09-07",
+    "zone": {
+      "min": 38.2,
+      "max": 50
+    }
+  },
+  {
+    "startDate": "2018-09-08",
     "endDate": "2018-11-19",
     "zone": {
       "min": 23.6,
@@ -911,14 +1119,46 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2019-04-02",
-    "endDate": "2019-05-01",
+    "endDate": "2019-04-21",
     "zone": {
       "min": 14.6,
       "max": 23.6
     }
   },
   {
-    "startDate": "2019-05-02",
+    "startDate": "2019-04-22",
+    "endDate": "2019-04-24",
+    "zone": {
+      "min": 23.6,
+      "max": 38.2
+    }
+  },
+  {
+    "startDate": "2019-04-25",
+    "endDate": "2019-04-25",
+    "zone": {
+      "min": 14.6,
+      "max": 23.6
+    }
+  },
+  {
+    "startDate": "2019-04-26",
+    "endDate": "2019-04-26",
+    "zone": {
+      "min": 23.6,
+      "max": 38.2
+    }
+  },
+  {
+    "startDate": "2019-04-27",
+    "endDate": "2019-04-30",
+    "zone": {
+      "min": 14.6,
+      "max": 23.6
+    }
+  },
+  {
+    "startDate": "2019-05-01",
     "endDate": "2019-05-12",
     "zone": {
       "min": 23.6,
@@ -935,14 +1175,14 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2019-06-21",
-    "endDate": "2019-07-26",
+    "endDate": "2019-07-28",
     "zone": {
       "min": 50,
       "max": 61.8
     }
   },
   {
-    "startDate": "2019-07-27",
+    "startDate": "2019-07-29",
     "endDate": "2019-07-30",
     "zone": {
       "min": 38.2,
@@ -951,14 +1191,14 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2019-07-31",
-    "endDate": "2019-08-27",
+    "endDate": "2019-08-28",
     "zone": {
       "min": 50,
       "max": 61.8
     }
   },
   {
-    "startDate": "2019-08-28",
+    "startDate": "2019-08-29",
     "endDate": "2019-09-01",
     "zone": {
       "min": 38.2,
@@ -967,22 +1207,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2019-09-02",
-    "endDate": "2019-09-20",
+    "endDate": "2019-09-22",
     "zone": {
       "min": 50,
       "max": 61.8
     }
   },
   {
-    "startDate": "2019-09-21",
-    "endDate": "2019-10-22",
+    "startDate": "2019-09-23",
+    "endDate": "2019-10-23",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2019-10-23",
+    "startDate": "2019-10-24",
     "endDate": "2019-10-24",
     "zone": {
       "min": 23.6,
@@ -991,38 +1231,38 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2019-10-25",
-    "endDate": "2019-11-19",
+    "endDate": "2019-11-20",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2019-11-20",
-    "endDate": "2020-01-15",
+    "startDate": "2019-11-21",
+    "endDate": "2020-01-14",
     "zone": {
       "min": 23.6,
       "max": 38.2
     }
   },
   {
-    "startDate": "2020-01-16",
-    "endDate": "2020-01-22",
+    "startDate": "2020-01-15",
+    "endDate": "2020-01-24",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2020-01-23",
-    "endDate": "2020-01-26",
+    "startDate": "2020-01-25",
+    "endDate": "2020-01-25",
     "zone": {
       "min": 23.6,
       "max": 38.2
     }
   },
   {
-    "startDate": "2020-01-27",
+    "startDate": "2020-01-26",
     "endDate": "2020-02-28",
     "zone": {
       "min": 38.2,
@@ -1031,30 +1271,14 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2020-02-29",
-    "endDate": "2020-03-01",
+    "endDate": "2020-02-29",
     "zone": {
       "min": 23.6,
       "max": 38.2
     }
   },
   {
-    "startDate": "2020-03-02",
-    "endDate": "2020-03-02",
-    "zone": {
-      "min": 38.2,
-      "max": 50
-    }
-  },
-  {
-    "startDate": "2020-03-03",
-    "endDate": "2020-03-03",
-    "zone": {
-      "min": 23.6,
-      "max": 38.2
-    }
-  },
-  {
-    "startDate": "2020-03-04",
+    "startDate": "2020-03-01",
     "endDate": "2020-03-07",
     "zone": {
       "min": 38.2,
@@ -1071,46 +1295,30 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2020-03-12",
-    "endDate": "2020-03-15",
+    "endDate": "2020-03-12",
     "zone": {
       "min": 14.6,
       "max": 23.6
     }
   },
   {
-    "startDate": "2020-03-16",
-    "endDate": "2020-03-16",
+    "startDate": "2020-03-13",
+    "endDate": "2020-03-13",
     "zone": {
-      "min": 0,
-      "max": 14.6
+      "min": 23.6,
+      "max": 38.2
     }
   },
   {
-    "startDate": "2020-03-17",
-    "endDate": "2020-03-17",
-    "zone": {
-      "min": 14.6,
-      "max": 23.6
-    }
-  },
-  {
-    "startDate": "2020-03-18",
-    "endDate": "2020-03-18",
-    "zone": {
-      "min": 0,
-      "max": 14.6
-    }
-  },
-  {
-    "startDate": "2020-03-19",
-    "endDate": "2020-03-25",
+    "startDate": "2020-03-14",
+    "endDate": "2020-03-23",
     "zone": {
       "min": 14.6,
       "max": 23.6
     }
   },
   {
-    "startDate": "2020-03-26",
+    "startDate": "2020-03-24",
     "endDate": "2020-03-28",
     "zone": {
       "min": 23.6,
@@ -1119,6 +1327,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2020-03-29",
+    "endDate": "2020-03-29",
+    "zone": {
+      "min": 14.6,
+      "max": 23.6
+    }
+  },
+  {
+    "startDate": "2020-03-30",
+    "endDate": "2020-03-30",
+    "zone": {
+      "min": 23.6,
+      "max": 38.2
+    }
+  },
+  {
+    "startDate": "2020-03-31",
     "endDate": "2020-03-31",
     "zone": {
       "min": 14.6,
@@ -1135,14 +1359,14 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2020-05-02",
-    "endDate": "2020-05-11",
+    "endDate": "2020-05-12",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2020-05-12",
+    "startDate": "2020-05-13",
     "endDate": "2020-06-05",
     "zone": {
       "min": 23.6,
@@ -1151,22 +1375,6 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2020-06-06",
-    "endDate": "2020-06-08",
-    "zone": {
-      "min": 38.2,
-      "max": 50
-    }
-  },
-  {
-    "startDate": "2020-06-09",
-    "endDate": "2020-06-09",
-    "zone": {
-      "min": 23.6,
-      "max": 38.2
-    }
-  },
-  {
-    "startDate": "2020-06-10",
     "endDate": "2020-06-10",
     "zone": {
       "min": 38.2,
@@ -1183,38 +1391,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2020-07-27",
-    "endDate": "2020-10-25",
+    "endDate": "2020-10-23",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2020-10-26",
-    "endDate": "2020-10-27",
+    "startDate": "2020-10-24",
+    "endDate": "2020-11-17",
     "zone": {
       "min": 50,
       "max": 61.8
     }
   },
   {
-    "startDate": "2020-10-28",
-    "endDate": "2020-10-28",
-    "zone": {
-      "min": 38.2,
-      "max": 50
-    }
-  },
-  {
-    "startDate": "2020-10-29",
-    "endDate": "2020-11-18",
-    "zone": {
-      "min": 50,
-      "max": 61.8
-    }
-  },
-  {
-    "startDate": "2020-11-19",
+    "startDate": "2020-11-18",
     "endDate": "2020-12-27",
     "zone": {
       "min": 61.8,
@@ -1311,46 +1503,14 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2021-05-21",
-    "endDate": "2021-07-19",
+    "endDate": "2021-08-21",
     "zone": {
       "min": 61.8,
       "max": 78.6
     }
   },
   {
-    "startDate": "2021-07-20",
-    "endDate": "2021-07-20",
-    "zone": {
-      "min": 50,
-      "max": 61.8
-    }
-  },
-  {
-    "startDate": "2021-07-21",
-    "endDate": "2021-07-21",
-    "zone": {
-      "min": 61.8,
-      "max": 78.6
-    }
-  },
-  {
-    "startDate": "2021-07-22",
-    "endDate": "2021-07-22",
-    "zone": {
-      "min": 50,
-      "max": 61.8
-    }
-  },
-  {
-    "startDate": "2021-07-23",
-    "endDate": "2021-08-22",
-    "zone": {
-      "min": 61.8,
-      "max": 78.6
-    }
-  },
-  {
-    "startDate": "2021-08-23",
+    "startDate": "2021-08-22",
     "endDate": "2021-08-23",
     "zone": {
       "min": 78.6,
@@ -1359,14 +1519,30 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2021-08-24",
-    "endDate": "2021-09-05",
+    "endDate": "2021-08-24",
     "zone": {
       "min": 61.8,
       "max": 78.6
     }
   },
   {
-    "startDate": "2021-09-06",
+    "startDate": "2021-08-25",
+    "endDate": "2021-08-25",
+    "zone": {
+      "min": 78.6,
+      "max": 85.4
+    }
+  },
+  {
+    "startDate": "2021-08-26",
+    "endDate": "2021-09-04",
+    "zone": {
+      "min": 61.8,
+      "max": 78.6
+    }
+  },
+  {
+    "startDate": "2021-09-05",
     "endDate": "2021-09-06",
     "zone": {
       "min": 78.6,
@@ -1415,14 +1591,14 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2021-10-27",
-    "endDate": "2021-11-08",
+    "endDate": "2021-11-07",
     "zone": {
       "min": 78.6,
       "max": 85.4
     }
   },
   {
-    "startDate": "2021-11-09",
+    "startDate": "2021-11-08",
     "endDate": "2021-11-11",
     "zone": {
       "min": 85.4,
@@ -1455,6 +1631,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2021-11-26",
+    "endDate": "2021-11-30",
+    "zone": {
+      "min": 61.8,
+      "max": 78.6
+    }
+  },
+  {
+    "startDate": "2021-12-01",
+    "endDate": "2021-12-01",
+    "zone": {
+      "min": 78.6,
+      "max": 85.4
+    }
+  },
+  {
+    "startDate": "2021-12-02",
     "endDate": "2022-01-06",
     "zone": {
       "min": 61.8,
@@ -1471,6 +1663,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2022-02-23",
+    "endDate": "2022-02-23",
+    "zone": {
+      "min": 38.2,
+      "max": 50
+    }
+  },
+  {
+    "startDate": "2022-02-24",
+    "endDate": "2022-02-25",
+    "zone": {
+      "min": 50,
+      "max": 61.8
+    }
+  },
+  {
+    "startDate": "2022-02-26",
     "endDate": "2022-02-27",
     "zone": {
       "min": 38.2,
@@ -1503,6 +1711,70 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2022-04-14",
+    "endDate": "2022-04-14",
+    "zone": {
+      "min": 38.2,
+      "max": 50
+    }
+  },
+  {
+    "startDate": "2022-04-15",
+    "endDate": "2022-04-16",
+    "zone": {
+      "min": 50,
+      "max": 61.8
+    }
+  },
+  {
+    "startDate": "2022-04-17",
+    "endDate": "2022-04-18",
+    "zone": {
+      "min": 38.2,
+      "max": 50
+    }
+  },
+  {
+    "startDate": "2022-04-19",
+    "endDate": "2022-04-19",
+    "zone": {
+      "min": 50,
+      "max": 61.8
+    }
+  },
+  {
+    "startDate": "2022-04-20",
+    "endDate": "2022-04-20",
+    "zone": {
+      "min": 38.2,
+      "max": 50
+    }
+  },
+  {
+    "startDate": "2022-04-21",
+    "endDate": "2022-04-22",
+    "zone": {
+      "min": 50,
+      "max": 61.8
+    }
+  },
+  {
+    "startDate": "2022-04-23",
+    "endDate": "2022-04-24",
+    "zone": {
+      "min": 38.2,
+      "max": 50
+    }
+  },
+  {
+    "startDate": "2022-04-25",
+    "endDate": "2022-04-25",
+    "zone": {
+      "min": 50,
+      "max": 61.8
+    }
+  },
+  {
+    "startDate": "2022-04-26",
     "endDate": "2022-05-10",
     "zone": {
       "min": 38.2,
@@ -1535,86 +1807,6 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2022-07-21",
-    "endDate": "2022-07-21",
-    "zone": {
-      "min": 14.6,
-      "max": 23.6
-    }
-  },
-  {
-    "startDate": "2022-07-22",
-    "endDate": "2022-07-22",
-    "zone": {
-      "min": 0,
-      "max": 14.6
-    }
-  },
-  {
-    "startDate": "2022-07-23",
-    "endDate": "2022-07-24",
-    "zone": {
-      "min": 14.6,
-      "max": 23.6
-    }
-  },
-  {
-    "startDate": "2022-07-25",
-    "endDate": "2022-07-26",
-    "zone": {
-      "min": 0,
-      "max": 14.6
-    }
-  },
-  {
-    "startDate": "2022-07-27",
-    "endDate": "2022-07-27",
-    "zone": {
-      "min": 14.6,
-      "max": 23.6
-    }
-  },
-  {
-    "startDate": "2022-07-28",
-    "endDate": "2022-07-28",
-    "zone": {
-      "min": 0,
-      "max": 14.6
-    }
-  },
-  {
-    "startDate": "2022-07-29",
-    "endDate": "2022-07-31",
-    "zone": {
-      "min": 14.6,
-      "max": 23.6
-    }
-  },
-  {
-    "startDate": "2022-08-01",
-    "endDate": "2022-08-01",
-    "zone": {
-      "min": 0,
-      "max": 14.6
-    }
-  },
-  {
-    "startDate": "2022-08-02",
-    "endDate": "2022-08-03",
-    "zone": {
-      "min": 14.6,
-      "max": 23.6
-    }
-  },
-  {
-    "startDate": "2022-08-04",
-    "endDate": "2022-08-06",
-    "zone": {
-      "min": 0,
-      "max": 14.6
-    }
-  },
-  {
-    "startDate": "2022-08-07",
     "endDate": "2022-08-18",
     "zone": {
       "min": 14.6,
@@ -1623,30 +1815,14 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2022-08-19",
-    "endDate": "2023-01-15",
+    "endDate": "2023-01-14",
     "zone": {
       "min": 0,
       "max": 14.6
     }
   },
   {
-    "startDate": "2023-01-16",
-    "endDate": "2023-01-17",
-    "zone": {
-      "min": 14.6,
-      "max": 23.6
-    }
-  },
-  {
-    "startDate": "2023-01-18",
-    "endDate": "2023-01-18",
-    "zone": {
-      "min": 0,
-      "max": 14.6
-    }
-  },
-  {
-    "startDate": "2023-01-19",
+    "startDate": "2023-01-15",
     "endDate": "2023-02-16",
     "zone": {
       "min": 14.6,
@@ -1671,14 +1847,14 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2023-03-14",
-    "endDate": "2023-04-11",
+    "endDate": "2023-04-10",
     "zone": {
       "min": 23.6,
       "max": 38.2
     }
   },
   {
-    "startDate": "2023-04-12",
+    "startDate": "2023-04-11",
     "endDate": "2023-04-20",
     "zone": {
       "min": 38.2,
@@ -1687,46 +1863,46 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2023-04-21",
-    "endDate": "2023-04-28",
+    "endDate": "2023-04-27",
     "zone": {
       "min": 23.6,
       "max": 38.2
     }
   },
   {
-    "startDate": "2023-04-29",
-    "endDate": "2023-05-03",
+    "startDate": "2023-04-28",
+    "endDate": "2023-05-12",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2023-05-04",
-    "endDate": "2023-05-04",
+    "startDate": "2023-05-13",
+    "endDate": "2023-05-29",
     "zone": {
       "min": 23.6,
       "max": 38.2
     }
   },
   {
-    "startDate": "2023-05-05",
-    "endDate": "2023-05-11",
+    "startDate": "2023-05-30",
+    "endDate": "2023-05-30",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2023-05-12",
-    "endDate": "2023-06-21",
+    "startDate": "2023-05-31",
+    "endDate": "2023-06-20",
     "zone": {
       "min": 23.6,
       "max": 38.2
     }
   },
   {
-    "startDate": "2023-06-22",
+    "startDate": "2023-06-21",
     "endDate": "2023-08-16",
     "zone": {
       "min": 38.2,
@@ -1735,38 +1911,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2023-08-17",
-    "endDate": "2023-10-20",
+    "endDate": "2023-10-18",
     "zone": {
       "min": 23.6,
       "max": 38.2
     }
   },
   {
-    "startDate": "2023-10-21",
-    "endDate": "2023-10-31",
+    "startDate": "2023-10-19",
+    "endDate": "2023-10-26",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2023-11-01",
-    "endDate": "2023-11-02",
-    "zone": {
-      "min": 50,
-      "max": 61.8
-    }
-  },
-  {
-    "startDate": "2023-11-03",
-    "endDate": "2023-11-03",
-    "zone": {
-      "min": 38.2,
-      "max": 50
-    }
-  },
-  {
-    "startDate": "2023-11-04",
+    "startDate": "2023-10-27",
     "endDate": "2023-12-07",
     "zone": {
       "min": 50,
@@ -1783,30 +1943,46 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2023-12-12",
-    "endDate": "2023-12-21",
+    "endDate": "2023-12-12",
     "zone": {
       "min": 50,
       "max": 61.8
     }
   },
   {
-    "startDate": "2023-12-22",
-    "endDate": "2023-12-25",
+    "startDate": "2023-12-13",
+    "endDate": "2023-12-13",
     "zone": {
       "min": 61.8,
       "max": 78.6
     }
   },
   {
-    "startDate": "2023-12-26",
-    "endDate": "2024-01-01",
+    "startDate": "2023-12-14",
+    "endDate": "2023-12-19",
     "zone": {
       "min": 50,
       "max": 61.8
     }
   },
   {
-    "startDate": "2024-01-02",
+    "startDate": "2023-12-20",
+    "endDate": "2023-12-26",
+    "zone": {
+      "min": 61.8,
+      "max": 78.6
+    }
+  },
+  {
+    "startDate": "2023-12-27",
+    "endDate": "2023-12-31",
+    "zone": {
+      "min": 50,
+      "max": 61.8
+    }
+  },
+  {
+    "startDate": "2024-01-01",
     "endDate": "2024-01-14",
     "zone": {
       "min": 61.8,
@@ -1815,6 +1991,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2024-01-15",
+    "endDate": "2024-01-28",
+    "zone": {
+      "min": 50,
+      "max": 61.8
+    }
+  },
+  {
+    "startDate": "2024-01-29",
+    "endDate": "2024-01-29",
+    "zone": {
+      "min": 61.8,
+      "max": 78.6
+    }
+  },
+  {
+    "startDate": "2024-01-30",
     "endDate": "2024-02-01",
     "zone": {
       "min": 50,
@@ -1823,22 +2015,6 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2024-02-02",
-    "endDate": "2024-02-04",
-    "zone": {
-      "min": 61.8,
-      "max": 78.6
-    }
-  },
-  {
-    "startDate": "2024-02-05",
-    "endDate": "2024-02-05",
-    "zone": {
-      "min": 50,
-      "max": 61.8
-    }
-  },
-  {
-    "startDate": "2024-02-06",
     "endDate": "2024-02-28",
     "zone": {
       "min": 61.8,
@@ -1847,6 +2023,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2024-02-29",
+    "endDate": "2024-03-03",
+    "zone": {
+      "min": 78.6,
+      "max": 85.4
+    }
+  },
+  {
+    "startDate": "2024-03-04",
+    "endDate": "2024-03-04",
+    "zone": {
+      "min": 85.4,
+      "max": 90
+    }
+  },
+  {
+    "startDate": "2024-03-05",
     "endDate": "2024-03-06",
     "zone": {
       "min": 78.6,
@@ -1911,22 +2103,6 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2024-05-20",
-    "endDate": "2024-05-20",
-    "zone": {
-      "min": 78.6,
-      "max": 85.4
-    }
-  },
-  {
-    "startDate": "2024-05-21",
-    "endDate": "2024-05-21",
-    "zone": {
-      "min": 61.8,
-      "max": 78.6
-    }
-  },
-  {
-    "startDate": "2024-05-22",
     "endDate": "2024-05-28",
     "zone": {
       "min": 78.6,
@@ -1959,14 +2135,14 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2024-06-01",
-    "endDate": "2024-06-10",
+    "endDate": "2024-06-11",
     "zone": {
       "min": 78.6,
       "max": 85.4
     }
   },
   {
-    "startDate": "2024-06-11",
+    "startDate": "2024-06-12",
     "endDate": "2024-09-05",
     "zone": {
       "min": 61.8,
@@ -1975,14 +2151,14 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2024-09-06",
-    "endDate": "2024-09-14",
+    "endDate": "2024-09-13",
     "zone": {
       "min": 50,
       "max": 61.8
     }
   },
   {
-    "startDate": "2024-09-15",
+    "startDate": "2024-09-14",
     "endDate": "2024-11-09",
     "zone": {
       "min": 61.8,
@@ -2047,22 +2223,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2025-02-05",
-    "endDate": "2025-02-06",
+    "endDate": "2025-02-20",
     "zone": {
       "min": 85.4,
       "max": 90
     }
   },
   {
-    "startDate": "2025-02-07",
-    "endDate": "2025-02-08",
+    "startDate": "2025-02-21",
+    "endDate": "2025-02-21",
     "zone": {
-      "min": 90,
-      "max": 100
+      "min": 78.6,
+      "max": 85.4
     }
   },
   {
-    "startDate": "2025-02-09",
+    "startDate": "2025-02-22",
     "endDate": "2025-02-23",
     "zone": {
       "min": 85.4,
@@ -2071,22 +2247,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2025-02-24",
-    "endDate": "2025-03-09",
+    "endDate": "2025-03-08",
     "zone": {
       "min": 78.6,
       "max": 85.4
     }
   },
   {
-    "startDate": "2025-03-10",
-    "endDate": "2025-04-23",
+    "startDate": "2025-03-09",
+    "endDate": "2025-04-22",
     "zone": {
       "min": 61.8,
       "max": 78.6
     }
   },
   {
-    "startDate": "2025-04-24",
+    "startDate": "2025-04-23",
     "endDate": "2025-05-08",
     "zone": {
       "min": 78.6,
@@ -2095,22 +2271,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2025-05-09",
-    "endDate": "2025-05-24",
+    "endDate": "2025-05-23",
     "zone": {
       "min": 85.4,
       "max": 90
     }
   },
   {
-    "startDate": "2025-05-25",
-    "endDate": "2025-05-29",
+    "startDate": "2025-05-24",
+    "endDate": "2025-05-28",
     "zone": {
       "min": 90,
       "max": 100
     }
   },
   {
-    "startDate": "2025-05-30",
+    "startDate": "2025-05-29",
     "endDate": "2025-06-08",
     "zone": {
       "min": 85.4,
@@ -2159,22 +2335,6 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2025-08-03",
-    "endDate": "2025-08-05",
-    "zone": {
-      "min": 85.4,
-      "max": 90
-    }
-  },
-  {
-    "startDate": "2025-08-06",
-    "endDate": "2025-08-07",
-    "zone": {
-      "min": 90,
-      "max": 100
-    }
-  },
-  {
-    "startDate": "2025-08-08",
     "endDate": "2025-08-11",
     "zone": {
       "min": 85.4,
@@ -2191,14 +2351,14 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2025-08-21",
-    "endDate": "2025-09-25",
+    "endDate": "2025-09-24",
     "zone": {
       "min": 85.4,
       "max": 90
     }
   },
   {
-    "startDate": "2025-09-26",
+    "startDate": "2025-09-25",
     "endDate": "2025-09-27",
     "zone": {
       "min": 78.6,
@@ -2207,14 +2367,14 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2025-09-28",
-    "endDate": "2025-10-05",
+    "endDate": "2025-10-04",
     "zone": {
       "min": 85.4,
       "max": 90
     }
   },
   {
-    "startDate": "2025-10-06",
+    "startDate": "2025-10-05",
     "endDate": "2025-10-09",
     "zone": {
       "min": 90,
@@ -2239,30 +2399,30 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2025-11-06",
-    "endDate": "2025-12-19",
+    "endDate": "2025-12-28",
     "zone": {
       "min": 61.8,
       "max": 78.6
     }
   },
   {
-    "startDate": "2025-12-20",
-    "endDate": "2025-12-25",
+    "startDate": "2025-12-29",
+    "endDate": "2025-12-29",
     "zone": {
       "min": 50,
       "max": 61.8
     }
   },
   {
-    "startDate": "2025-12-26",
-    "endDate": "2025-12-26",
+    "startDate": "2025-12-30",
+    "endDate": "2025-12-30",
     "zone": {
       "min": 61.8,
       "max": 78.6
     }
   },
   {
-    "startDate": "2025-12-27",
+    "startDate": "2025-12-31",
     "endDate": "2026-01-01",
     "zone": {
       "min": 50,
@@ -2271,94 +2431,78 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2026-01-02",
-    "endDate": "2026-01-23",
+    "endDate": "2026-01-24",
     "zone": {
       "min": 61.8,
       "max": 78.6
     }
   },
   {
-    "startDate": "2026-01-24",
-    "endDate": "2026-02-02",
+    "startDate": "2026-01-25",
+    "endDate": "2026-02-03",
     "zone": {
       "min": 50,
       "max": 61.8
     }
   },
   {
-    "startDate": "2026-02-03",
-    "endDate": "2026-02-18",
+    "startDate": "2026-02-04",
+    "endDate": "2026-02-22",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2026-02-19",
-    "endDate": "2026-03-03",
+    "startDate": "2026-02-23",
+    "endDate": "2026-02-24",
     "zone": {
       "min": 23.6,
       "max": 38.2
     }
   },
   {
-    "startDate": "2026-03-04",
-    "endDate": "2026-03-05",
+    "startDate": "2026-02-25",
+    "endDate": "2026-02-25",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2026-03-06",
-    "endDate": "2026-03-06",
+    "startDate": "2026-02-26",
+    "endDate": "2026-02-27",
     "zone": {
       "min": 23.6,
       "max": 38.2
     }
   },
   {
-    "startDate": "2026-03-07",
-    "endDate": "2026-03-07",
+    "startDate": "2026-02-28",
+    "endDate": "2026-02-28",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2026-03-08",
-    "endDate": "2026-03-10",
+    "startDate": "2026-03-01",
+    "endDate": "2026-03-02",
     "zone": {
       "min": 23.6,
       "max": 38.2
     }
   },
   {
-    "startDate": "2026-03-11",
-    "endDate": "2026-03-12",
+    "startDate": "2026-03-03",
+    "endDate": "2026-04-02",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2026-03-13",
-    "endDate": "2026-03-14",
-    "zone": {
-      "min": 23.6,
-      "max": 38.2
-    }
-  },
-  {
-    "startDate": "2026-03-15",
-    "endDate": "2026-03-28",
-    "zone": {
-      "min": 38.2,
-      "max": 50
-    }
-  },
-  {
-    "startDate": "2026-03-29",
+    "startDate": "2026-04-03",
     "endDate": "2026-04-06",
     "zone": {
       "min": 23.6,
@@ -2375,30 +2519,46 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2026-04-26",
-    "endDate": "2026-04-26",
+    "endDate": "2026-04-29",
     "zone": {
       "min": 50,
       "max": 61.8
     }
   },
   {
-    "startDate": "2026-04-27",
-    "endDate": "2026-05-07",
+    "startDate": "2026-04-30",
+    "endDate": "2026-04-30",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2026-05-08",
-    "endDate": "2026-05-13",
+    "startDate": "2026-05-01",
+    "endDate": "2026-05-02",
     "zone": {
       "min": 50,
       "max": 61.8
     }
   },
   {
-    "startDate": "2026-05-14",
+    "startDate": "2026-05-03",
+    "endDate": "2026-05-03",
+    "zone": {
+      "min": 38.2,
+      "max": 50
+    }
+  },
+  {
+    "startDate": "2026-05-04",
+    "endDate": "2026-05-16",
+    "zone": {
+      "min": 50,
+      "max": 61.8
+    }
+  },
+  {
+    "startDate": "2026-05-17",
     "endDate": "2026-06-02",
     "zone": {
       "min": 38.2,
@@ -2407,22 +2567,22 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2026-06-03",
-    "endDate": "2026-08-21",
+    "endDate": "2026-08-20",
     "zone": {
       "min": 23.6,
       "max": 38.2
     }
   },
   {
-    "startDate": "2026-08-22",
-    "endDate": "2026-08-26",
+    "startDate": "2026-08-21",
+    "endDate": "2026-08-25",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2026-08-27",
+    "startDate": "2026-08-26",
     "endDate": "2026-08-30",
     "zone": {
       "min": 50,
@@ -2431,30 +2591,30 @@ const cbbiFiboZones = [
   },
   {
     "startDate": "2026-08-31",
-    "endDate": "2026-09-05",
+    "endDate": "2026-09-04",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2026-09-06",
-    "endDate": "2026-09-07",
+    "startDate": "2026-09-05",
+    "endDate": "2026-09-09",
     "zone": {
       "min": 50,
       "max": 61.8
     }
   },
   {
-    "startDate": "2026-09-08",
-    "endDate": "2026-09-19",
+    "startDate": "2026-09-10",
+    "endDate": "2026-09-18",
     "zone": {
       "min": 38.2,
       "max": 50
     }
   },
   {
-    "startDate": "2026-09-20",
+    "startDate": "2026-09-19",
     "endDate": "2026-11-07",
     "zone": {
       "min": 50,
