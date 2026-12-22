@@ -846,7 +846,7 @@ const cbbiFiboZonesCycle = [
   },
   {
     "startDate": "2025-10-17",
-    "endDate": "2026-12-20",
+    "endDate": "2026-12-21",
     "zone": {
       "min": 14.6,
       "max": 85.4,
